@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/borayeim-blip"><img width="100%" alt="YEIM BORA — Web, Android, IoT and AI" src="./assets/yeim-bora-banner-flipboard.svg" /></a>
+</p>
+
 <h1 align="center">Hi 👋, I'm Bora Yeim</h1>
 <p align="center"><strong>Full-Stack Developer · DevOps · Cloud Enthusiast</strong><br/>🇰🇭 Cambodia</p>
 <p align="center">
